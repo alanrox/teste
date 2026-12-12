@@ -13,7 +13,7 @@ XS4 = [480, 800, 1120, 1440]
 
 class Video:
     def __init__(self, titulo):
-        self.rt = {"titulo": titulo, "formato": "horizontal", "vozes": ["pm_alex"], "velocidade": 1.05,
+        self.rt = {"titulo": titulo, "formato": "horizontal", "vozes": ["pm_alex"], "velocidade": 1.05, "cauda": 2.5,
                    "falas": [], "hud": [], "cenas": []}
 
     def cena(self, fundo, clima, falas, els, **extra):
@@ -60,32 +60,55 @@ def linha(y, num, emoji_, txt, valor=None, cor_valor="ouro", t=0, tam=46, w=1300
     return els
 
 
-def cena_inscricao(v, fala, legendas):
+def cena_canal(v, promessa):
+    """Apresenta o canal logo depois do gancho (sem pedir inscrição ainda)."""
+    fala = ("Aqui no Cifranima, a gente explica dinheiro com desenho e conta simples, sem economês. Fica até o final: " + promessa[0],
+            ["Aqui no Cifranima, a gente explica dinheiro com desenho e conta simples, sem economês.", "Fica até o final: " + promessa[1]])
+
     def els(f):
         return [
-            {"tipo": "texto", "txt": "ANTES DE COMEÇAR…", "tam": 70, "cor": "tinta", "y": 150, "t": 0.1},
-            {"tipo": "inscrever", "x": 960, "y": 340, "tam": 56, "t": f"{f}:0.3", "clique": f"{f}:0.55"},
-            {"tipo": "emoji", "e": "👍", "x": 700, "y": 340, "tam": 120, "t": f"{f}:0.62", "som": "pop", "f": 700},
-            {"tipo": "emoji", "e": "🔔", "x": 1240, "y": 340, "tam": 110, "t": f"{f}:0.75", "balanca": True},
-        ] + bonecos(festa=f"{f}:0.4")
-    v.cena("claro", "leve", [(fala, legendas)], els)
+            {"tipo": "texto", "txt": "CIFRANIMA", "tam": 110, "cor": "ouro", "contorno": True, "y": 170, "t": 0.1},
+            {"tipo": "etiqueta", "txt": "dinheiro com desenho e conta simples", "tam": 40, "y": 300, "t": f"{f}:0.25"},
+            {"tipo": "emoji", "e": "✏️", "x": 640, "y": 470, "tam": 110, "t": f"{f}:0.3", "balanca": True},
+            {"tipo": "emoji", "e": "🧮", "x": 960, "y": 470, "tam": 110, "t": f"{f}:0.38"},
+            {"tipo": "emoji", "e": "💰", "x": 1280, "y": 470, "tam": 110, "t": f"{f}:0.46", "flutua": True},
+        ] + bonecos(festa=f"{f}:0.6")
+    return v.cena("claro", "leve", [fala], els)
 
 
-def cena_encerramento(v, pergunta, rotulos, titulo="OBRIGADO POR ASSISTIR!"):
-    def els(f1, f2):
-        out = [{"tipo": "texto", "txt": titulo, "tam": 72, "cor": "tinta", "y": 130, "t": 0.1},
-               {"tipo": "inscrever", "x": 960, "y": 290, "tam": 52, "t": f"{f1}:0.25", "clique": f"{f1}:0.5"},
-               {"tipo": "emoji", "e": "👍", "x": 680, "y": 290, "tam": 110, "t": f"{f1}:0.15"},
-               {"tipo": "emoji", "e": "🔔", "x": 1240, "y": 290, "tam": 100, "t": f"{f1}:0.75", "balanca": True}]
-        out += bonecos(festa=f"{f2}:0.35")
-        for i, x in enumerate(XS4):
-            out.append({"tipo": "circulo", "num": i + 1, "cor": CORES[i], "r": 44, "x": x, "y": 470, "t": f"{f2}:0.35+{0.32 * i:.2f}"})
-            out.append({"tipo": "etiqueta", "txt": rotulos[i], "tam": 26, "x": x, "y": 400, "t": f"{f2}:0.1"})
+def cena_like(v):
+    """Pedido de like no meio do vídeo, depois de entregar algo útil."""
+    return v.cena("escuro", "normal", [
+        ("Se isso já clareou alguma coisa pra você, deixa o laique. Isso ajuda o vídeo a chegar em mais gente que está começando.",
+         ["Se isso já clareou alguma coisa pra você, deixa o like.", "Isso ajuda o vídeo a chegar em mais gente que está começando."], {"vel": 1.1}),
+    ], lambda f: [
+        {"tipo": "emoji", "e": "👍", "x": 960, "y": 430, "tam": 260, "t": f"{f}:0.3", "som": "pop", "f": 700,
+         "move": [{"t": f"{f}:0.45", "s": 1.15, "dur": 0.25, "som": False}, {"t": f"{f}:0.45+0.25", "s": 1.0, "dur": 0.25, "som": False}]},
+        {"tipo": "selo", "txt": "SE AJUDOU, DEIXA O LIKE", "tam": 54, "y": 700, "t": f"{f}:0.35"},
+    ])
+
+
+def cena_encerramento(v, resumo, pergunta, proximo, rotulos):
+    """Resumo, pergunta, inscrição com motivo e próximo vídeo. O lado direito fica livre
+    para a tela final do YouTube (vídeo sugerido + botão de inscrição)."""
+    def els(f1, f2, f3, f4):
+        out = [{"tipo": "texto", "txt": "OBRIGADO POR ASSISTIR!", "tam": 60, "x": 560, "y": 110, "t": 0.1},
+               {"tipo": "inscrever", "x": 560, "y": 250, "tam": 46, "t": f"{f3}:0.1", "clique": f"{f3}:0.4"},
+               {"tipo": "emoji", "e": "🔔", "x": 840, "y": 250, "tam": 90, "t": f"{f3}:0.55", "balanca": True},
+               {"tipo": "caixa", "w": 700, "h": 400, "x": 1440, "y": 430, "cor": "rgba(255,255,255,0.06)", "borda": "rgba(255,255,255,0.35)", "t": f"{f4}:0.0", "som": False},
+               {"tipo": "texto", "txt": "PRÓXIMO VÍDEO", "tam": 44, "cor": "ouro", "x": 1440, "y": 430, "t": f"{f4}:0.1"}]
+        xs = [190, 380, 570, 760]
+        for i, x in enumerate(xs):
+            out.append({"tipo": "boneco", "cor": CORES[i], "num": i + 1, "x": x, "y": 820, "s": 0.55, "t": 0.2 + 0.1 * i, "festa": f"{f2}:0.4+{0.25 * i:.2f}"})
+            out.append({"tipo": "circulo", "num": i + 1, "cor": CORES[i], "r": 34, "x": x, "y": 560, "t": f"{f2}:0.4+{0.25 * i:.2f}"})
+            out.append({"tipo": "etiqueta", "txt": rotulos[i], "tam": 22, "x": x, "y": 505, "t": f"{f2}:0.2"})
+        out.append({"tipo": "cartao", "titulo": "RESUMO", "icone": "📌", "cor": "verde", "txt": resumo[1][0] if len(resumo[1]) == 1 else " ".join(resumo[1]), "w": 760, "tam": 28, "x": 500, "y": 390, "t": f"{f1}:0.1", "sai": f"{f2}:0.0"})
         return out
-    v.cena("claro", "final", [
-        ("Se esse vídeo te ajudou, deixa o laique, se inscreve e ativa o sininho, pra não perder os próximos.",
-         ["Se esse vídeo te ajudou, deixa o like, se inscreve e ativa o sininho…", "…pra não perder os próximos."]),
-        (pergunta[0], pergunta[1])], els)
+    return v.cena("escuro", "final", [
+        resumo, pergunta,
+        ("Se você quer aprender mais, se inscreve no Cifranima: toda semana tem uma decisão nova com os irmãos.",
+         ["Se você quer aprender mais, se inscreve no Cifranima:", "toda semana tem uma decisão nova com os irmãos."]),
+        proximo], els, cauda=True)
 
 
 def placar(inicio, fim, passos):
@@ -113,8 +136,7 @@ def video_dividas():
         {"tipo": "selo", "txt": "R$ 3.300 DE JUROS", "tam": 40, "cor": "verde", "x": 1220, "y": 480, "t": f"{b}:0.85"},
     ] + bonecos(y=880, s=0.62, t0=0.4), camera=[{"t": 0, "zoom": 1.05, "dur": 12}])
 
-    cena_inscricao(v, "Antes de começar: se você quer aprender a lidar com dinheiro de um jeito simples, se inscreve no canal e deixa o laique. Isso ajuda demais o canal a crescer.",
-                   ["Antes de começar: se você quer aprender a lidar com dinheiro de um jeito simples…", "…se inscreve no canal e deixa o like. Isso ajuda demais o canal a crescer."])
+    cena_canal(v, ("no final, você vai ver quem pagou menos juros, e qual é a ordem certa pra pagar.", "no final, você vai ver quem pagou menos juros, e qual é a ordem certa pra pagar."))
 
     v.cena("escuro", "normal", [
         ("Primeiro, as dívidas. Cada irmão devia em quatro lugares.", ["Primeiro, as dívidas.", "Cada irmão devia em quatro lugares."], {"vel": 1.1}),
@@ -146,7 +168,7 @@ def video_dividas():
         {"tipo": "cartao", "titulo": "ERRO COMUM", "icone": "⚠️", "cor": "vermelho", "txt": "Pagar uma dívida enquanto cria outra.", "w": 620, "x": 960, "y": 220, "t": f"{b}:0.3"},
     ])
 
-    v.cena("escuro", "normal", [
+    est = v.cena("escuro", "normal", [
         ("Agora, cada um escolheu um jeito de pagar.", ["Agora, cada um escolheu um jeito de pagar."], {"vel": 1.1}),
         ("O primeiro dividiu o dinheiro igualmente entre as dívidas, sem prioridade.", ["O primeiro dividiu o dinheiro igualmente entre as dívidas, sem prioridade."]),
         ("O segundo pagou primeiro a menor dívida, pra sentir que estava avançando. Esse método se chama bola de neve.",
@@ -163,7 +185,7 @@ def video_dividas():
         *linha(720, 4, "🔄", "troca a dívida cara + avalanche", t=f"{e}:0.05", w=1200),
     ], impacto=True, capitulo=True)
 
-    v.cena("escuro", "normal", [
+    tr = v.cena("escuro", "normal", [
         ("Por que trocar uma dívida por outra ajuda? Porque juro de doze por cento ao mês é caríssimo. Em um ano, a dívida quase quadruplica.",
          ["Por que trocar uma dívida por outra ajuda?", "Porque 12% ao mês é caríssimo: em um ano, a dívida quase quadruplica."]),
         ("A três por cento ao mês, a mesma dívida cresce bem menos. Isso se chama troca, ou portabilidade de dívida, e dá pra negociar no banco.",
@@ -177,7 +199,9 @@ def video_dividas():
         {"tipo": "cartao", "titulo": "ATENÇÃO", "icone": "⚠️", "cor": "vermelho", "txt": "Só funciona se você não voltar a usar o cartão.", "w": 460, "tam": 30, "x": 300, "y": 500, "t": f"{c}:0.1"},
     ])
 
-    v.cena("escuro", "final", [
+    cena_like(v)
+
+    res = v.cena("escuro", "final", [
         ("E aí? Quem saiu primeiro das dívidas, e quem pagou menos juros?", ["E aí? Quem saiu primeiro das dívidas, e quem pagou menos juros?"], {"suspense": 1.3, "vel": 1.0}),
         ("O primeiro, que dividiu igual, levou vinte e três meses, e pagou quase dez mil reais de juros.",
          ["O primeiro, que dividiu igual, levou 23 meses…", "…e pagou quase R$ 10 mil de juros."]),
@@ -210,11 +234,16 @@ def video_dividas():
         *linha(730, 4, "🏔️", "pague a de juros mais altos", t=f"{b}:0.5", w=1100),
     ])
 
-    cena_encerramento(v, ("E comenta aqui embaixo: qual irmão você seria? Um, dois, três ou quatro? Até o próximo vídeo!",
-                          ["E comenta aqui embaixo: qual irmão você seria? 1, 2, 3 ou 4?", "Até o próximo vídeo!"]),
-                      ["DIVIDE IGUAL", "BOLA DE NEVE", "AVALANCHE", "TROCA + AVALANCHE"])
-    v.rt["hud"].append(placar("17:0.0", "20:0-0.4", [[{"t": "13:0.3", "txt": "divide igual"}], [{"t": "14:0.3", "txt": "bola de neve"}],
-                                                     [{"t": "15:0.3", "txt": "avalanche"}], [{"t": "16:0.5", "txt": "troca + avalanche"}]]))
+    cena_encerramento(v,
+        ("Resumindo: pare de aumentar a dívida, liste os juros de cada uma, troque as caras por uma mais barata, e pague primeiro a de juros mais altos.",
+         ["Resumindo: pare de aumentar a dívida, liste os juros de cada uma…", "…troque as caras por uma mais barata, e pague primeiro a de juros mais altos."]),
+        ("E me conta aqui nos comentários: qual irmão você seria? Um, dois, três ou quatro?",
+         ["E me conta nos comentários: qual irmão você seria?", "1, 2, 3 ou 4?"]),
+        ("E o próximo vídeo já está aqui do lado: como montar a sua reserva de emergência, pra não voltar pras dívidas. Te vejo lá!",
+         ["E o próximo vídeo já está aqui do lado: como montar a sua reserva de emergência…", "…pra não voltar pras dívidas. Te vejo lá!"]),
+        ["DIVIDE IGUAL", "BOLA DE NEVE", "AVALANCHE", "TROCA"])
+    v.rt["hud"].append(placar(f"{tr[0]}:0.0", f"{res[0]}:0-0.4", [[{"t": f"{est[1]}:0.3", "txt": "divide igual"}], [{"t": f"{est[2]}:0.3", "txt": "bola de neve"}],
+                                                     [{"t": f"{est[3]}:0.3", "txt": "avalanche"}], [{"t": f"{est[4]}:0.5", "txt": "troca + avalanche"}]]))
     v.salvar("02-como-sair-das-dividas")
 
 
@@ -237,8 +266,7 @@ def video_reserva():
         {"tipo": "boneco", "cor": "cinza", "x": 960, "y": 880, "s": 0.7, "olhar": True, "boca": "triste", "t": 0.3},
     ], camera=[{"t": 0, "zoom": 1.05, "dur": 12}])
 
-    cena_inscricao(v, "Antes de começar: se você quer organizar o seu dinheiro de um jeito simples, se inscreve no canal e deixa o laique. Isso ajuda muito o canal.",
-                   ["Antes de começar: se você quer organizar o seu dinheiro de um jeito simples…", "…se inscreve no canal e deixa o like. Isso ajuda muito o canal."])
+    cena_canal(v, ("no final, você vai saber exatamente quanto guardar, e onde a sua reserva rende mais.", "no final, você vai saber exatamente quanto guardar, e onde a sua reserva rende mais."))
 
     v.cena("escuro", "normal", [
         ("Reserva de emergência é um dinheiro separado só pra imprevistos: perder o emprego, uma doença, o carro quebrar.",
@@ -272,7 +300,9 @@ def video_reserva():
         {"tipo": "cartao", "titulo": "DICA", "icone": "💡", "cor": "verde", "txt": "Comece com 1 mês de gastos e vá aumentando.", "w": 640, "tam": 32, "x": 960, "y": 790, "t": f"{d}:0.4"},
     ])
 
-    v.cena("cidade", "normal", [
+    cena_like(v)
+
+    onde = v.cena("cidade", "normal", [
         ("Agora, onde deixar esse dinheiro? Quatro irmãos tinham dez mil reais de reserva. Cada um guardou num lugar.",
          ["Agora, onde deixar esse dinheiro?", "Quatro irmãos tinham R$ 10 mil de reserva. Cada um guardou num lugar."], {"vel": 1.08}),
         ("O primeiro deixou na conta corrente. O segundo, na poupança.", ["O primeiro deixou na conta corrente. O segundo, na poupança."]),
@@ -334,7 +364,7 @@ def video_reserva():
         {"tipo": "etiqueta", "txt": "18 meses × R$ 500 = R$ 9.000", "tam": 32, "x": 960, "y": 700, "t": f"{b}:0.6"},
     ])
 
-    v.cena("escuro", "final", [
+    res = v.cena("escuro", "final", [
         ("Então, quem fez a melhor escolha?", ["Então, quem fez a melhor escolha?"], {"suspense": 1.3, "vel": 1.0}),
         ("O terceiro e o quarto: o dinheiro rendeu, ficou seguro, e estava disponível na hora. O segundo ficou no meio do caminho. E o primeiro perdeu pra inflação.",
          ["O terceiro e o quarto: o dinheiro rendeu, ficou seguro, e estava disponível na hora.", "O segundo ficou no meio do caminho. E o primeiro perdeu pra inflação."]),
@@ -346,11 +376,16 @@ def video_reserva():
         {"tipo": "xis", "r": 46, "x": 480, "y": 470, "t": f"{b}:0.85"},
     ], impacto=True)
 
-    cena_encerramento(v, ("E comenta aqui embaixo: onde está a sua reserva hoje? Um, dois, três ou quatro? Até o próximo vídeo!",
-                          ["E comenta aqui embaixo: onde está a sua reserva hoje? 1, 2, 3 ou 4?", "Até o próximo vídeo!"]),
-                      ["CONTA CORRENTE", "POUPANÇA", "TESOURO SELIC", "CDB 100% CDI"])
-    v.rt["hud"].append(placar("10:0.0", "22:0-0.4", [[{"t": "11:0.2", "txt": "conta corrente"}], [{"t": "11:0.65", "txt": "poupança"}],
-                                                     [{"t": "12:0.2", "txt": "Tesouro Selic"}], [{"t": "12:0.6", "txt": "CDB 100% do CDI"}]]))
+    cena_encerramento(v,
+        ("Resumindo: guarde de três a seis meses dos seus gastos, num lugar seguro, que rende e que dá pra sacar na hora, como o Tesouro Selic ou um cê dê bê de liquidez diária.",
+         ["Resumindo: guarde de 3 a 6 meses dos seus gastos, num lugar seguro, que rende e dá pra sacar na hora…", "…como o Tesouro Selic ou um CDB de liquidez diária."]),
+        ("E me conta aqui nos comentários: onde está a sua reserva hoje? Um, dois, três ou quatro?",
+         ["E me conta nos comentários: onde está a sua reserva hoje?", "1, 2, 3 ou 4?"]),
+        ("E o próximo vídeo já está aqui do lado: juros compostos, e por que quem começa cedo chega mais longe. Te vejo lá!",
+         ["E o próximo vídeo já está aqui do lado: juros compostos, e por que quem começa cedo chega mais longe.", "Te vejo lá!"]),
+        ["CONTA", "POUPANÇA", "TESOURO SELIC", "CDB 100% CDI"])
+    v.rt["hud"].append(placar(f"{onde[0]}:0.0", f"{res[0]}:0-0.4", [[{"t": f"{onde[1]}:0.2", "txt": "conta corrente"}], [{"t": f"{onde[1]}:0.65", "txt": "poupança"}],
+                                                     [{"t": f"{onde[2]}:0.2", "txt": "Tesouro Selic"}], [{"t": f"{onde[2]}:0.6", "txt": "CDB 100% do CDI"}]]))
     v.salvar("03-reserva-de-emergencia")
 
 
@@ -370,8 +405,7 @@ def video_juros():
         {"tipo": "boneco", "cor": "cinza", "x": 660, "y": 880, "s": 0.7, "olhar": True, "t": 0.3},
     ], camera=[{"t": 0, "zoom": 1.05, "dur": 12}])
 
-    cena_inscricao(v, "Antes de começar: se você quer aprender a fazer o dinheiro trabalhar por você, se inscreve no canal e deixa o laique. Isso ajuda muito.",
-                   ["Antes de começar: se você quer aprender a fazer o dinheiro trabalhar por você…", "…se inscreve no canal e deixa o like. Isso ajuda muito."])
+    cena_canal(v, ("você vai ver quanto cada irmão juntou, e por que o tempo vale mais que o dinheiro.", "você vai ver quanto cada irmão juntou, e por que o tempo vale mais que o dinheiro."))
 
     v.cena("escuro", "normal", [
         ("Primeiro, o que são juros compostos. Imagine mil reais rendendo dez por cento ao ano.",
@@ -386,9 +420,9 @@ def video_juros():
         {"tipo": "barras", "x": 960, "y": 800, "w": 1200, "h": 460, "valores": [1000, 1100, 1210, 1331], "min": 600, "max": 1400,
          "cores": ["cinza", "azul", "verde", "ouro"], "rotulos": ["início", "ano 1", "ano 2", "ano 3"], "tamRotulo": 34,
          "ts": [f"{a}:0.8", f"{b}:0.4", f"{c}:0.55", f"{d}:0.1"], "pre": "R$ ", "textos": ["R$ 1.000", "R$ 1.100", "R$ 1.210", "R$ 1.331"], "tamValor": 46},
-        {"tipo": "etiqueta", "txt": "+100", "tam": 30, "cor": "verde", "x": 660, "y": 280, "t": f"{b}:0.3"},
-        {"tipo": "etiqueta", "txt": "+110", "tam": 30, "cor": "verde", "x": 1110, "y": 250, "t": f"{c}:0.45"},
-        {"tipo": "etiqueta", "txt": "+121", "tam": 30, "cor": "verde", "x": 1410, "y": 220, "t": f"{d}:0.05"},
+        {"tipo": "etiqueta", "txt": "+100", "tam": 30, "cor": "verde", "x": 810, "y": 430, "t": f"{b}:0.3"},
+        {"tipo": "etiqueta", "txt": "+110", "tam": 30, "cor": "verde", "x": 1110, "y": 365, "t": f"{c}:0.45"},
+        {"tipo": "etiqueta", "txt": "+121", "tam": 30, "cor": "verde", "x": 1410, "y": 295, "t": f"{d}:0.05"},
         {"tipo": "selo", "txt": "JUROS SOBRE JUROS", "tam": 44, "x": 500, "y": 220, "t": f"{d}:0.6", "brilho": True},
     ], impacto=True, capitulo=True)
 
@@ -410,7 +444,9 @@ def video_juros():
         {"tipo": "nota", "w": 280, "txt": "R$ 4.000", "x": 1480, "y": 640, "t": f"{c}:0.9"},
     ])
 
-    v.cena("cidade", "normal", [
+    cena_like(v)
+
+    irm = v.cena("cidade", "normal", [
         ("Agora, a história. Quatro irmãos decidiram investir até os sessenta anos, rendendo dez por cento ao ano.",
          ["Agora, a história.", "Quatro irmãos decidiram investir até os 60 anos, rendendo 10% ao ano."], {"vel": 1.08}),
         ("O primeiro começou aos vinte e cinco, com trezentos reais por mês. O segundo, aos trinta e cinco. E o terceiro, aos quarenta e cinco, também com trezentos.",
@@ -425,7 +461,7 @@ def video_juros():
         {"tipo": "etiqueta", "txt": "AOS 45 · R$ 600", "tam": 28, "cor": "laranja", "x": 1440, "y": 520, "t": f"{c}:0.7"},
     ], impacto=True, capitulo=True)
 
-    v.cena("escuro", "final", [
+    res = v.cena("escuro", "final", [
         ("Aos sessenta anos, quanto cada um tinha?", ["Aos 60 anos, quanto cada um tinha?"], {"suspense": 1.3, "vel": 1.0}),
         ("O terceiro, que começou aos quarenta e cinco, tinha cento e vinte mil.", ["O terceiro, que começou aos 45, tinha R$ 120 mil."]),
         ("O quarto, que colocou o dobro, chegou a duzentos e quarenta mil. Dobrou o esforço, dobrou o resultado.",
@@ -440,7 +476,7 @@ def video_juros():
          "cores": CORES, "rotulos": ["desde os 25", "desde os 35", "desde os 45", "45, o dobro"], "tamRotulo": 32,
          "ts": [f"{e}:0.15", f"{d}:0.2", f"{b}:0.25", f"{c}:0.25"], "pre": "R$ ", "suf": " mil", "div": 1000,
          "textos": ["R$ 1,03 mi", "R$ 372 mil", "R$ 120 mil", "R$ 240 mil"], "tamValor": 44},
-        {"tipo": "etiqueta", "txt": "do bolso: R$ 126 mil", "tam": 28, "cor": "ouro", "x": 472, "y": 360, "t": f"{e}:0.6"},
+        {"tipo": "etiqueta", "txt": "do bolso: R$ 126 mil", "tam": 28, "cor": "ouro", "x": 472, "y": 600, "t": f"{e}:0.6"},
         {"tipo": "boneco", "cor": "azul", "num": 1, "x": 472, "y": 220, "s": 0.4, "festa": f"{e}:0.4", "t": f"{e}:0.35"},
     ], impacto=True)
 
@@ -459,11 +495,16 @@ def video_juros():
         {"tipo": "etiqueta", "txt": "cresce mais rápido no final", "tam": 30, "x": 1350, "y": 800, "t": f"{c}:0.6"},
     ])
 
-    cena_encerramento(v, ("E comenta aqui embaixo: com quantos anos você começou a investir? Até o próximo vídeo!",
-                          ["E comenta aqui embaixo: com quantos anos você começou a investir?", "Até o próximo vídeo!"]),
-                      ["AOS 25", "AOS 35", "AOS 45", "AOS 45 · DOBRO"])
-    v.rt["hud"].append(placar("11:0.0", "14:0-0.4", [[{"t": "12:0.25", "txt": "aos 25 · R$ 300"}], [{"t": "12:0.55", "txt": "aos 35 · R$ 300"}],
-                                                     [{"t": "12:0.8", "txt": "aos 45 · R$ 300"}], [{"t": "13:0.7", "txt": "aos 45 · R$ 600"}]]))
+    cena_encerramento(v,
+        ("Resumindo: juros compostos são juros sobre juros, e o ingrediente mais importante é o tempo. Quanto antes você começa, menos precisa guardar.",
+         ["Resumindo: juros compostos são juros sobre juros, e o ingrediente mais importante é o tempo.", "Quanto antes você começa, menos precisa guardar."]),
+        ("E me conta aqui nos comentários: com quantos anos você começou a investir? Ou vai começar hoje?",
+         ["E me conta nos comentários: com quantos anos você começou a investir?", "Ou vai começar hoje?"]),
+        ("E o próximo vídeo já está aqui do lado: a renda fixa do zero, com Selic, cê dê i e Tesouro. Te vejo lá!",
+         ["E o próximo vídeo já está aqui do lado: a renda fixa do zero, com Selic, CDI e Tesouro.", "Te vejo lá!"]),
+        ["AOS 25", "AOS 35", "AOS 45", "45 · DOBRO"])
+    v.rt["hud"].append(placar(f"{irm[0]}:0.0", f"{res[0]}:0-0.4", [[{"t": f"{irm[1]}:0.25", "txt": "aos 25 · R$ 300"}], [{"t": f"{irm[1]}:0.55", "txt": "aos 35 · R$ 300"}],
+                                                     [{"t": f"{irm[1]}:0.8", "txt": "aos 45 · R$ 300"}], [{"t": f"{irm[2]}:0.7", "txt": "aos 45 · R$ 600"}]]))
     v.salvar("04-juros-compostos")
 
 

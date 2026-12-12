@@ -372,7 +372,7 @@ def main():
         env[i1: i1 + rampa] = np.linspace(0, 1, len(env[i1: i1 + rampa]))
         musica = musica * env
     # trilha com bateria tem picos maiores: mira um nível um pouco mais alto para soar presente
-    alvo = 0.16 if tp.get("climas") else 0.11
+    alvo = 0.13 if tp.get("climas") else 0.11  # revisão do canal: trilha um pouco mais baixa sob a voz
     if tp.get("silencios"):
         musica *= alvo / np.abs(musica).max()
         for a, b in tp["silencios"]:

@@ -30,4 +30,15 @@ for v in $VS; do
   case $v in pm_alex) SUF="" ;; pf_dora) SUF="-voz-feminina" ;; *) SUF="-$v" ;; esac
   ffmpeg -y -loglevel error -i "$W/mudo.mp4" -i "$W/mix_$v.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart "$D/$NOME$SUF.mp4"
 done
+# legendas sincronizadas (.srt) para enviar junto com o vídeo
+python3 - "$W/tempos.json" "$D/legendas-pt-BR.srt" <<'PY'
+import json, sys
+t = json.load(open(sys.argv[1]))
+def ts(x):
+    return f"{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int(round((x % 1) * 1000)) % 1000:03d}"
+linhas = [l for f in t["falas"] for l in f["legendas"]]
+with open(sys.argv[2], "w", encoding="utf-8") as out:
+    for i, l in enumerate(linhas, 1):
+        out.write(f"{i}\n{ts(l['s'])} --> {ts(min(l['e'], l['s'] + 7))}\n{l['t'].replace('…', '...')}\n\n")
+PY
 echo "pronto: $D/$NOME.mp4 ($(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/$NOME.mp4")s)"
