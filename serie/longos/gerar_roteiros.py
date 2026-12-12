@@ -131,8 +131,8 @@ def video_dividas():
         *linha(400, "2", "🏦", "cheque especial: R$ 1.500", "8% ao mês", "vermelho", t=f"{b}:0.55"),
         *linha(540, "3", "💸", "empréstimo: R$ 5.000", "2,5% ao mês", "ouro", t=f"{c}:0.05"),
         *linha(680, "4", "🚗", "financiamento: R$ 8.000", "1,5% ao mês", "ouro", t=f"{c}:0.55"),
-        {"tipo": "selo", "txt": "JUROS: ≈ R$ 725 POR MÊS", "tam": 40, "cor": "vermelho", "x": 700, "y": 800, "t": f"{d}:0.3"},
-        {"tipo": "selo", "txt": "PARA PAGAR: R$ 1.200 POR MÊS", "tam": 40, "cor": "verde", "x": 1300, "y": 800, "t": f"{e}:0.3"},
+        {"tipo": "selo", "txt": "JUROS: ≈ R$ 725 POR MÊS", "tam": 34, "cor": "vermelho", "x": 560, "y": 800, "t": f"{d}:0.3"},
+        {"tipo": "selo", "txt": "PARA PAGAR: R$ 1.200 POR MÊS", "tam": 34, "cor": "verde", "x": 1360, "y": 800, "t": f"{e}:0.3"},
     ], impacto=True, capitulo=True)
 
     v.cena("claro", "normal", [
@@ -190,10 +190,10 @@ def video_dividas():
         {"tipo": "barras", "x": 960, "y": 800, "w": 1300, "h": 480, "valores": [9900, 6949, 6378, 3297], "max": 10000,
          "cores": CORES, "rotulos": ["dividiu igual", "bola de neve", "avalanche", "troca + avalanche"], "tamRotulo": 32,
          "ts": [f"{b}:0.3", f"{c}:0.3", f"{d}:0.3", f"{e}:0.3"], "pre": "R$ ", "textos": ["R$ 9.900", "R$ 6.949", "R$ 6.378", "R$ 3.297"], "tamValor": 44},
-        {"tipo": "etiqueta", "txt": "23 meses", "tam": 28, "x": 472, "y": 865, "t": f"{b}:0.5"},
-        {"tipo": "etiqueta", "txt": "21 meses", "tam": 28, "x": 797, "y": 865, "t": f"{c}:0.5"},
-        {"tipo": "etiqueta", "txt": "20 meses", "tam": 28, "x": 1122, "y": 865, "t": f"{d}:0.5"},
-        {"tipo": "etiqueta", "txt": "18 meses", "tam": 28, "cor": "verde", "x": 1447, "y": 865, "t": f"{e}:0.5"},
+        {"tipo": "etiqueta", "txt": "23 meses", "tam": 28, "x": 472, "y": 760, "t": f"{b}:0.5"},
+        {"tipo": "etiqueta", "txt": "21 meses", "tam": 28, "x": 797, "y": 760, "t": f"{c}:0.5"},
+        {"tipo": "etiqueta", "txt": "20 meses", "tam": 28, "x": 1122, "y": 760, "t": f"{d}:0.5"},
+        {"tipo": "etiqueta", "txt": "18 meses", "tam": 28, "cor": "verde", "x": 1447, "y": 760, "t": f"{e}:0.5"},
         {"tipo": "boneco", "cor": "laranja", "num": 4, "x": 1447, "y": 590, "s": 0.42, "festa": f"{e}:0.8", "t": f"{e}:0.75"},
     ], impacto=True, camera=[])
 
@@ -213,7 +213,7 @@ def video_dividas():
     cena_encerramento(v, ("E comenta aqui embaixo: qual irmão você seria? Um, dois, três ou quatro? Até o próximo vídeo!",
                           ["E comenta aqui embaixo: qual irmão você seria? 1, 2, 3 ou 4?", "Até o próximo vídeo!"]),
                       ["DIVIDE IGUAL", "BOLA DE NEVE", "AVALANCHE", "TROCA + AVALANCHE"])
-    v.rt["hud"].append(placar("12:0.0", "20:0-0.4", [[{"t": "13:0.3", "txt": "divide igual"}], [{"t": "14:0.3", "txt": "bola de neve"}],
+    v.rt["hud"].append(placar("17:0.0", "20:0-0.4", [[{"t": "13:0.3", "txt": "divide igual"}], [{"t": "14:0.3", "txt": "bola de neve"}],
                                                      [{"t": "15:0.3", "txt": "avalanche"}], [{"t": "16:0.5", "txt": "troca + avalanche"}]]))
     v.salvar("02-como-sair-das-dividas")
 
