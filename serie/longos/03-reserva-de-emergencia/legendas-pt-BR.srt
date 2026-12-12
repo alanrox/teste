@@ -1,0 +1,208 @@
+1
+00:00:00,300 --> 00:00:02,258
+Imagina perder o emprego amanhã.
+
+2
+00:00:02,258 --> 00:00:05,310
+Quanto tempo você aguentaria pagando as contas?
+
+3
+00:00:05,354 --> 00:00:07,719
+A resposta está na reserva de emergência.
+
+4
+00:00:07,719 --> 00:00:13,030
+Hoje você vai ver quanto guardar, e onde deixar esse dinheiro rendendo, sem correr risco.
+
+5
+00:00:13,454 --> 00:00:18,420
+Aqui no Cifranima, a gente explica dinheiro com desenho e conta simples, sem economês.
+
+6
+00:00:18,420 --> 00:00:24,487
+Fica até o final: no final, você vai saber exatamente quanto guardar, e onde a sua reserva rende mais.
+
+7
+00:00:24,911 --> 00:00:28,589
+Reserva de emergência é um dinheiro separado só pra imprevistos:
+
+8
+00:00:28,589 --> 00:00:31,408
+perder o emprego, uma doença, o carro quebrar.
+
+9
+00:00:31,452 --> 00:00:34,179
+Ela não é pra viagem, nem pra investir em ações.
+
+10
+00:00:34,179 --> 00:00:38,558
+A função dela é te proteger, e estar disponível na hora que você precisar.
+
+11
+00:00:38,982 --> 00:00:40,850
+Quanto guardar? A conta é simples:
+
+12
+00:00:40,850 --> 00:00:43,607
+some quanto você gasta por mês com o essencial.
+
+13
+00:00:43,651 --> 00:00:48,019
+Se você tem carteira assinada, guarde de 3 a 6 meses desses gastos.
+
+14
+00:00:48,019 --> 00:00:52,433
+Se é autônomo, ou tem renda que varia, o ideal é de 6 a 12 meses.
+
+15
+00:00:52,477 --> 00:00:56,332
+Por exemplo: quem gasta R$ 3.000 por mês, com carteira assinada...
+
+16
+00:00:56,332 --> 00:00:58,496
+...precisa de R$ 9 mil a R$ 18 mil.
+
+17
+00:00:58,540 --> 00:01:01,006
+Parece muito? Não precisa juntar de uma vez.
+
+18
+00:01:01,006 --> 00:01:03,703
+Comece com um mês de gastos, e vá aumentando.
+
+19
+00:01:04,127 --> 00:01:07,094
+Se isso já clareou alguma coisa pra você, deixa o like.
+
+20
+00:01:07,094 --> 00:01:10,560
+Isso ajuda o vídeo a chegar em mais gente que está começando.
+
+21
+00:01:10,984 --> 00:01:12,864
+Agora, onde deixar esse dinheiro?
+
+22
+00:01:12,864 --> 00:01:16,972
+Quatro irmãos tinham R$ 10 mil de reserva. Cada um guardou num lugar.
+
+23
+00:01:17,016 --> 00:01:20,802
+O primeiro deixou na conta corrente. O segundo, na poupança.
+
+24
+00:01:20,846 --> 00:01:23,389
+O terceiro colocou no Tesouro Selic.
+
+25
+00:01:23,389 --> 00:01:27,875
+E o quarto, num CDB de liquidez diária, que paga 100% do CDI.
+
+26
+00:01:28,299 --> 00:01:31,424
+Os quatro podiam sacar o dinheiro quando quisessem.
+
+27
+00:01:31,424 --> 00:01:35,645
+Mas veja quanto cada um tinha depois de um ano, com a Selic a 10%.
+
+28
+00:01:35,689 --> 00:01:39,295
+Na conta corrente: os mesmos R$ 10 mil. Não rendeu nada.
+
+29
+00:01:39,339 --> 00:01:41,884
+Na poupança: cerca de R$ 10.650.
+
+30
+00:01:41,884 --> 00:01:45,321
+Ela é isenta de imposto, mas rende menos.
+
+31
+00:01:45,365 --> 00:01:49,237
+No Tesouro Selic e no CDB: cerca de R$ 10.825...
+
+32
+00:01:49,237 --> 00:01:52,274
+...já descontado o Imposto de Renda.
+
+33
+00:01:52,698 --> 00:01:57,406
+E a segurança? O Tesouro Selic é garantido pelo governo federal.
+
+34
+00:01:57,406 --> 00:02:01,848
+O CDB, pelo FGC, até R$ 250 mil por pessoa, em cada banco.
+
+35
+00:02:01,892 --> 00:02:05,248
+Os dois estão entre os investimentos mais seguros do país.
+
+36
+00:02:05,248 --> 00:02:09,127
+E o dinheiro cai na conta no mesmo dia, ou no dia útil seguinte.
+
+37
+00:02:09,171 --> 00:02:13,742
+Um erro comum é colocar a reserva em ações, ou em fundos com resgate demorado.
+
+38
+00:02:13,742 --> 00:02:17,962
+Na hora da emergência, o dinheiro pode estar valendo menos, ou preso.
+
+39
+00:02:18,386 --> 00:02:22,213
+Na prática: use o app do seu banco ou de uma corretora...
+
+40
+00:02:22,213 --> 00:02:29,068
+...procure Tesouro Selic, ou CDB de liquidez diária com 100% do CDI, e programe um valor todo mês.
+
+41
+00:02:29,112 --> 00:02:34,361
+Com R$ 500 por mês, uma reserva de R$ 9 mil fica pronta em cerca de um ano e meio.
+
+42
+00:02:34,785 --> 00:02:36,900
+Então, quem fez a melhor escolha?
+
+43
+00:02:38,244 --> 00:02:42,894
+O terceiro e o quarto: o dinheiro rendeu, ficou seguro, e estava disponível na hora.
+
+44
+00:02:42,894 --> 00:02:46,890
+O segundo ficou no meio do caminho. E o primeiro perdeu pra inflação.
+
+45
+00:02:47,314 --> 00:02:53,354
+Resumindo: guarde de 3 a 6 meses dos seus gastos, num lugar seguro, que rende e dá pra sacar na hora...
+
+46
+00:02:53,354 --> 00:02:56,580
+...como o Tesouro Selic ou um CDB de liquidez diária.
+
+47
+00:02:56,624 --> 00:03:00,512
+E me conta nos comentários: onde está a sua reserva hoje?
+
+48
+00:03:00,512 --> 00:03:01,574
+1, 2, 3 ou 4?
+
+49
+00:03:01,618 --> 00:03:04,828
+Se você quer aprender mais, se inscreve no Cifranima:
+
+50
+00:03:04,828 --> 00:03:07,851
+toda semana tem uma decisão nova com os irmãos.
+
+51
+00:03:07,895 --> 00:03:13,877
+E o próximo vídeo já está aqui do lado: juros compostos, e por que quem começa cedo chega mais longe.
+
+52
+00:03:13,877 --> 00:03:14,705
+Te vejo lá!
+

@@ -1,0 +1,192 @@
+1
+00:00:00,300 --> 00:00:04,232
+Dá pra juntar R$ 1 milhão guardando só R$ 300 por mês?
+
+2
+00:00:04,276 --> 00:00:08,275
+Dá. Mas depende de uma coisa que quase ninguém leva a sério: o tempo.
+
+3
+00:00:08,275 --> 00:00:12,508
+Hoje você vai entender juros compostos de verdade, com contas simples.
+
+4
+00:00:12,932 --> 00:00:17,628
+Aqui no Cifranima, a gente explica dinheiro com desenho e conta simples, sem economês.
+
+5
+00:00:17,628 --> 00:00:23,264
+Fica até o final: você vai ver quanto cada irmão juntou, e por que o tempo vale mais que o dinheiro.
+
+6
+00:00:23,688 --> 00:00:26,059
+Primeiro, o que são juros compostos.
+
+7
+00:00:26,059 --> 00:00:28,671
+Imagine R$ 1.000 rendendo 10% ao ano.
+
+8
+00:00:28,715 --> 00:00:31,070
+No primeiro ano, eles rendem R$ 100.
+
+9
+00:00:31,070 --> 00:00:32,751
+Você fica com R$ 1.100.
+
+10
+00:00:32,795 --> 00:00:37,284
+No segundo ano, os 10% são sobre R$ 1.100. Rendem R$ 110.
+
+11
+00:00:37,284 --> 00:00:39,272
+Você fica com R$ 1.210.
+
+12
+00:00:39,316 --> 00:00:43,708
+No terceiro, rendem R$ 121. O rendimento também passa a render.
+
+13
+00:00:43,708 --> 00:00:45,976
+Isso se chama juros compostos.
+
+14
+00:00:46,400 --> 00:00:50,851
+Tem um truque pra calcular isso de cabeça: a regra dos 72.
+
+15
+00:00:50,895 --> 00:00:52,727
+Divida 72 pela taxa ao ano.
+
+16
+00:00:52,727 --> 00:00:56,567
+O resultado é quantos anos o dinheiro leva pra dobrar.
+
+17
+00:00:56,611 --> 00:00:59,431
+A 10% ao ano, 72 ÷ 10 = 7,2.
+
+18
+00:00:59,431 --> 00:01:05,045
+Em uns 7 anos, o dinheiro dobra. E em 14, quadruplica.
+
+19
+00:01:05,469 --> 00:01:08,436
+Se isso já clareou alguma coisa pra você, deixa o like.
+
+20
+00:01:08,436 --> 00:01:11,902
+Isso ajuda o vídeo a chegar em mais gente que está começando.
+
+21
+00:01:12,326 --> 00:01:13,574
+Agora, a história.
+
+22
+00:01:13,574 --> 00:01:18,534
+Quatro irmãos decidiram investir até os 60 anos, rendendo 10% ao ano.
+
+23
+00:01:18,578 --> 00:01:22,474
+O primeiro começou aos 25, com R$ 300 por mês.
+
+24
+00:01:22,474 --> 00:01:27,646
+O segundo, aos 35. E o terceiro, aos 45, também com R$ 300.
+
+25
+00:01:27,690 --> 00:01:29,850
+O quarto também começou aos 45.
+
+26
+00:01:29,850 --> 00:01:33,648
+Mas, pra compensar, colocou o dobro: R$ 600 por mês.
+
+27
+00:01:34,072 --> 00:01:36,436
+Aos 60 anos, quanto cada um tinha?
+
+28
+00:01:37,780 --> 00:01:41,743
+O terceiro, que começou aos 45, tinha R$ 120 mil.
+
+29
+00:01:41,787 --> 00:01:44,921
+O quarto, que colocou o dobro, chegou a R$ 240 mil.
+
+30
+00:01:44,921 --> 00:01:47,370
+Dobrou o esforço, dobrou o resultado.
+
+31
+00:01:47,414 --> 00:01:50,950
+O segundo, que começou dez anos antes, tinha R$ 370 mil...
+
+32
+00:01:50,950 --> 00:01:53,021
+...guardando menos que o quarto.
+
+33
+00:01:53,065 --> 00:01:55,300
+E o primeiro passou de R$ 1 milhão.
+
+34
+00:01:55,300 --> 00:02:00,072
+Do próprio bolso, saíram só R$ 126 mil. O resto foram juros sobre juros.
+
+35
+00:02:00,496 --> 00:02:04,663
+Um detalhe importante: esses valores não descontam a inflação.
+
+36
+00:02:04,663 --> 00:02:09,811
+Em dinheiro de hoje, valem menos. Mas quem começa antes, chega mais longe.
+
+37
+00:02:09,855 --> 00:02:12,926
+Na prática, não espere ter muito dinheiro pra começar.
+
+38
+00:02:12,926 --> 00:02:16,911
+Comece com o que der, mesmo que seja pouco, e aumente quando puder.
+
+39
+00:02:16,955 --> 00:02:21,662
+E não interrompa no meio do caminho. Os juros compostos fazem mais efeito no final...
+
+40
+00:02:21,662 --> 00:02:25,751
+...como uma bola de neve, que cresce mais rápido quanto maior ela fica.
+
+41
+00:02:26,175 --> 00:02:31,643
+Resumindo: juros compostos são juros sobre juros, e o ingrediente mais importante é o tempo.
+
+42
+00:02:31,643 --> 00:02:34,672
+Quanto antes você começa, menos precisa guardar.
+
+43
+00:02:34,716 --> 00:02:38,819
+E me conta nos comentários: com quantos anos você começou a investir?
+
+44
+00:02:38,819 --> 00:02:40,185
+Ou vai começar hoje?
+
+45
+00:02:40,229 --> 00:02:43,439
+Se você quer aprender mais, se inscreve no Cifranima:
+
+46
+00:02:43,439 --> 00:02:46,461
+toda semana tem uma decisão nova com os irmãos.
+
+47
+00:02:46,505 --> 00:02:51,729
+E o próximo vídeo já está aqui do lado: a renda fixa do zero, com Selic, CDI e Tesouro.
+
+48
+00:02:51,729 --> 00:02:52,565
+Te vejo lá!
+

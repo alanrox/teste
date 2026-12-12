@@ -420,9 +420,9 @@ def video_juros():
         {"tipo": "barras", "x": 960, "y": 800, "w": 1200, "h": 460, "valores": [1000, 1100, 1210, 1331], "min": 600, "max": 1400,
          "cores": ["cinza", "azul", "verde", "ouro"], "rotulos": ["início", "ano 1", "ano 2", "ano 3"], "tamRotulo": 34,
          "ts": [f"{a}:0.8", f"{b}:0.4", f"{c}:0.55", f"{d}:0.1"], "pre": "R$ ", "textos": ["R$ 1.000", "R$ 1.100", "R$ 1.210", "R$ 1.331"], "tamValor": 46},
-        {"tipo": "etiqueta", "txt": "+100", "tam": 30, "cor": "verde", "x": 810, "y": 430, "t": f"{b}:0.3"},
-        {"tipo": "etiqueta", "txt": "+110", "tam": 30, "cor": "verde", "x": 1110, "y": 365, "t": f"{c}:0.45"},
-        {"tipo": "etiqueta", "txt": "+121", "tam": 30, "cor": "verde", "x": 1410, "y": 295, "t": f"{d}:0.05"},
+        {"tipo": "etiqueta", "txt": "+100", "tam": 30, "cor": "verde", "x": 810, "y": 395, "t": f"{b}:0.3"},
+        {"tipo": "etiqueta", "txt": "+110", "tam": 30, "cor": "verde", "x": 1110, "y": 330, "t": f"{c}:0.45"},
+        {"tipo": "etiqueta", "txt": "+121", "tam": 30, "cor": "verde", "x": 1410, "y": 260, "t": f"{d}:0.05"},
         {"tipo": "selo", "txt": "JUROS SOBRE JUROS", "tam": 44, "x": 500, "y": 220, "t": f"{d}:0.6", "brilho": True},
     ], impacto=True, capitulo=True)
 
