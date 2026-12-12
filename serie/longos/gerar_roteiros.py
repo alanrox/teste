@@ -218,7 +218,7 @@ def video_dividas():
         {"tipo": "etiqueta", "txt": "21 meses", "tam": 28, "x": 797, "y": 760, "t": f"{c}:0.5"},
         {"tipo": "etiqueta", "txt": "20 meses", "tam": 28, "x": 1122, "y": 760, "t": f"{d}:0.5"},
         {"tipo": "etiqueta", "txt": "18 meses", "tam": 28, "cor": "verde", "x": 1447, "y": 760, "t": f"{e}:0.5"},
-        {"tipo": "boneco", "cor": "laranja", "num": 4, "x": 1447, "y": 590, "s": 0.42, "festa": f"{e}:0.8", "t": f"{e}:0.75"},
+        {"tipo": "boneco", "cor": "laranja", "num": 4, "x": 1447, "y": 535, "s": 0.42, "festa": f"{e}:0.8", "t": f"{e}:0.75"},
     ], impacto=True, camera=[])
 
     v.cena("escuro", "final", [
