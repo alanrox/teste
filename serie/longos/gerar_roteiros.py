@@ -318,7 +318,7 @@ def video_reserva():
         {"tipo": "escudo", "txt": "FGC", "s": 0.75, "x": 1360, "y": 430, "t": f"{a}:0.55"},
         {"tipo": "etiqueta", "txt": "CDB: até R$ 250 mil", "tam": 32, "cor": "verde", "x": 1360, "y": 700, "t": f"{a}:0.7"},
         {"tipo": "selo", "txt": "SAQUE NO MESMO DIA OU NO SEGUINTE", "tam": 36, "cor": "ciano", "x": 940, "y": 120, "t": f"{b}:0.6"},
-        {"tipo": "cartao", "titulo": "ERRO COMUM", "icone": "⚠️", "cor": "vermelho", "txt": "Reserva em ações ou em fundo com resgate demorado.", "w": 700, "tam": 32, "x": 960, "y": 820, "t": f"{c}:0.1"},
+        {"tipo": "cartao", "titulo": "ERRO COMUM", "icone": "⚠️", "cor": "vermelho", "txt": "Reserva em ações ou em fundo com resgate demorado.", "w": 500, "tam": 30, "x": 960, "y": 560, "t": f"{c}:0.1"},
     ])
 
     v.cena("claro", "normal", [
