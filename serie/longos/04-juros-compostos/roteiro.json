@@ -1,0 +1,934 @@
+{
+ "titulo": "Juros compostos",
+ "formato": "horizontal",
+ "vozes": [
+  "pm_alex"
+ ],
+ "velocidade": 1.05,
+ "falas": [
+  {
+   "cena": 0,
+   "fala": "Dá pra juntar um milhão de reais guardando só trezentos por mês?",
+   "legendas": [
+    "Dá pra juntar R$ 1 milhão guardando só R$ 300 por mês?"
+   ]
+  },
+  {
+   "cena": 0,
+   "fala": "Dá. Mas depende de uma coisa que quase ninguém leva a sério: o tempo. Hoje você vai entender juros compostos de verdade, com contas simples.",
+   "legendas": [
+    "Dá. Mas depende de uma coisa que quase ninguém leva a sério: o tempo.",
+    "Hoje você vai entender juros compostos de verdade, com contas simples."
+   ]
+  },
+  {
+   "cena": 1,
+   "fala": "Antes de começar: se você quer aprender a fazer o dinheiro trabalhar por você, se inscreve no canal e deixa o laique. Isso ajuda muito.",
+   "legendas": [
+    "Antes de começar: se você quer aprender a fazer o dinheiro trabalhar por você…",
+    "…se inscreve no canal e deixa o like. Isso ajuda muito."
+   ]
+  },
+  {
+   "cena": 2,
+   "fala": "Primeiro, o que são juros compostos. Imagine mil reais rendendo dez por cento ao ano.",
+   "legendas": [
+    "Primeiro, o que são juros compostos.",
+    "Imagine R$ 1.000 rendendo 10% ao ano."
+   ],
+   "vel": 1.08
+  },
+  {
+   "cena": 2,
+   "fala": "No primeiro ano, eles rendem cem reais. Você fica com mil e cem.",
+   "legendas": [
+    "No primeiro ano, eles rendem R$ 100.",
+    "Você fica com R$ 1.100."
+   ]
+  },
+  {
+   "cena": 2,
+   "fala": "No segundo ano, os dez por cento são sobre mil e cem. Rendem cento e dez. Você fica com mil, duzentos e dez.",
+   "legendas": [
+    "No segundo ano, os 10% são sobre R$ 1.100. Rendem R$ 110.",
+    "Você fica com R$ 1.210."
+   ]
+  },
+  {
+   "cena": 2,
+   "fala": "No terceiro, rendem cento e vinte e um. O rendimento também passa a render. Isso se chama juros compostos.",
+   "legendas": [
+    "No terceiro, rendem R$ 121. O rendimento também passa a render.",
+    "Isso se chama juros compostos."
+   ]
+  },
+  {
+   "cena": 3,
+   "fala": "Tem um truque pra calcular isso de cabeça: a regra dos setenta e dois.",
+   "legendas": [
+    "Tem um truque pra calcular isso de cabeça: a regra dos 72."
+   ]
+  },
+  {
+   "cena": 3,
+   "fala": "Divida setenta e dois pela taxa ao ano. O resultado é quantos anos o dinheiro leva pra dobrar.",
+   "legendas": [
+    "Divida 72 pela taxa ao ano.",
+    "O resultado é quantos anos o dinheiro leva pra dobrar."
+   ]
+  },
+  {
+   "cena": 3,
+   "fala": "A dez por cento ao ano, setenta e dois dividido por dez dá sete vírgula dois. Em uns sete anos, o dinheiro dobra. E em catorze, quadruplica.",
+   "legendas": [
+    "A 10% ao ano, 72 ÷ 10 = 7,2.",
+    "Em uns 7 anos, o dinheiro dobra. E em 14, quadruplica."
+   ]
+  },
+  {
+   "cena": 4,
+   "fala": "Agora, a história. Quatro irmãos decidiram investir até os sessenta anos, rendendo dez por cento ao ano.",
+   "legendas": [
+    "Agora, a história.",
+    "Quatro irmãos decidiram investir até os 60 anos, rendendo 10% ao ano."
+   ],
+   "vel": 1.08
+  },
+  {
+   "cena": 4,
+   "fala": "O primeiro começou aos vinte e cinco, com trezentos reais por mês. O segundo, aos trinta e cinco. E o terceiro, aos quarenta e cinco, também com trezentos.",
+   "legendas": [
+    "O primeiro começou aos 25, com R$ 300 por mês.",
+    "O segundo, aos 35. E o terceiro, aos 45, também com R$ 300."
+   ]
+  },
+  {
+   "cena": 4,
+   "fala": "O quarto também começou aos quarenta e cinco. Mas, pra compensar, colocou o dobro: seiscentos por mês.",
+   "legendas": [
+    "O quarto também começou aos 45.",
+    "Mas, pra compensar, colocou o dobro: R$ 600 por mês."
+   ]
+  },
+  {
+   "cena": 5,
+   "fala": "Aos sessenta anos, quanto cada um tinha?",
+   "legendas": [
+    "Aos 60 anos, quanto cada um tinha?"
+   ],
+   "suspense": 1.3,
+   "vel": 1.0
+  },
+  {
+   "cena": 5,
+   "fala": "O terceiro, que começou aos quarenta e cinco, tinha cento e vinte mil.",
+   "legendas": [
+    "O terceiro, que começou aos 45, tinha R$ 120 mil."
+   ]
+  },
+  {
+   "cena": 5,
+   "fala": "O quarto, que colocou o dobro, chegou a duzentos e quarenta mil. Dobrou o esforço, dobrou o resultado.",
+   "legendas": [
+    "O quarto, que colocou o dobro, chegou a R$ 240 mil.",
+    "Dobrou o esforço, dobrou o resultado."
+   ]
+  },
+  {
+   "cena": 5,
+   "fala": "O segundo, que começou dez anos antes, tinha trezentos e setenta mil, guardando menos que o quarto.",
+   "legendas": [
+    "O segundo, que começou dez anos antes, tinha R$ 370 mil…",
+    "…guardando menos que o quarto."
+   ]
+  },
+  {
+   "cena": 5,
+   "fala": "E o primeiro passou de um milhão. Do próprio bolso, saíram só cento e vinte e seis mil. O resto foram juros sobre juros.",
+   "legendas": [
+    "E o primeiro passou de R$ 1 milhão.",
+    "Do próprio bolso, saíram só R$ 126 mil. O resto foram juros sobre juros."
+   ]
+  },
+  {
+   "cena": 6,
+   "fala": "Um detalhe importante: esses valores não descontam a inflação. Em dinheiro de hoje, valem menos. Mas a lição continua: quem começa antes, chega mais longe.",
+   "legendas": [
+    "Um detalhe importante: esses valores não descontam a inflação.",
+    "Em dinheiro de hoje, valem menos. Mas quem começa antes, chega mais longe."
+   ]
+  },
+  {
+   "cena": 6,
+   "fala": "Na prática, não espere ter muito dinheiro pra começar. Comece com o que der, mesmo que seja pouco, e aumente quando puder.",
+   "legendas": [
+    "Na prática, não espere ter muito dinheiro pra começar.",
+    "Comece com o que der, mesmo que seja pouco, e aumente quando puder."
+   ]
+  },
+  {
+   "cena": 6,
+   "fala": "E não interrompa no meio do caminho. Os juros compostos fazem mais efeito no final, como uma bola de neve, que cresce mais rápido quanto maior ela fica.",
+   "legendas": [
+    "E não interrompa no meio do caminho. Os juros compostos fazem mais efeito no final…",
+    "…como uma bola de neve, que cresce mais rápido quanto maior ela fica."
+   ]
+  },
+  {
+   "cena": 7,
+   "fala": "Se esse vídeo te ajudou, deixa o laique, se inscreve e ativa o sininho, pra não perder os próximos.",
+   "legendas": [
+    "Se esse vídeo te ajudou, deixa o like, se inscreve e ativa o sininho…",
+    "…pra não perder os próximos."
+   ]
+  },
+  {
+   "cena": 7,
+   "fala": "E comenta aqui embaixo: com quantos anos você começou a investir? Até o próximo vídeo!",
+   "legendas": [
+    "E comenta aqui embaixo: com quantos anos você começou a investir?",
+    "Até o próximo vídeo!"
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "tipo": "placar",
+   "x": 1450,
+   "y": 28,
+   "w": 440,
+   "t": "11:0.0",
+   "sai": "14:0-0.4",
+   "itens": [
+    {
+     "num": 1,
+     "cor": "azul",
+     "passos": [
+      {
+       "t": "12:0.25",
+       "txt": "aos 25 · R$ 300"
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "cor": "verde",
+     "passos": [
+      {
+       "t": "12:0.55",
+       "txt": "aos 35 · R$ 300"
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "cor": "amarelo",
+     "passos": [
+      {
+       "t": "12:0.8",
+       "txt": "aos 45 · R$ 300"
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "cor": "laranja",
+     "passos": [
+      {
+       "t": "13:0.7",
+       "txt": "aos 45 · R$ 600"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cenas": [
+  {
+   "fundo": "escuro",
+   "clima": "leve",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "R$ 300 POR MÊS =\nR$ 1 MILHÃO?",
+     "cores": [
+      "branco",
+      "ouro"
+     ],
+     "tam": 96,
+     "y": 230,
+     "t": 0.1
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "x": 960,
+     "y": 560,
+     "tam": 170,
+     "t": "2:0.3",
+     "balanca": true
+    },
+    {
+     "tipo": "emoji",
+     "e": "💰",
+     "x": 1250,
+     "y": 580,
+     "tam": 130,
+     "t": "1:0.6",
+     "flutua": true
+    },
+    {
+     "tipo": "boneco",
+     "cor": "cinza",
+     "x": 660,
+     "y": 880,
+     "s": 0.7,
+     "olhar": true,
+     "t": 0.3
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.05,
+     "dur": 12
+    }
+   ]
+  },
+  {
+   "fundo": "claro",
+   "clima": "leve",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "ANTES DE COMEÇAR…",
+     "tam": 70,
+     "cor": "tinta",
+     "y": 150,
+     "t": 0.1
+    },
+    {
+     "tipo": "inscrever",
+     "x": 960,
+     "y": 340,
+     "tam": 56,
+     "t": "3:0.3",
+     "clique": "3:0.55"
+    },
+    {
+     "tipo": "emoji",
+     "e": "👍",
+     "x": 700,
+     "y": 340,
+     "tam": 120,
+     "t": "3:0.62",
+     "som": "pop",
+     "f": 700
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔔",
+     "x": 1240,
+     "y": 340,
+     "tam": 110,
+     "t": "3:0.75",
+     "balanca": true
+    },
+    {
+     "tipo": "boneco",
+     "cor": "azul",
+     "num": 1,
+     "x": 480,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.2,
+     "festa": "3:0.4+0.00"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "verde",
+     "num": 2,
+     "x": 800,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.30000000000000004,
+     "festa": "3:0.4+0.32"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "amarelo",
+     "num": 3,
+     "x": 1120,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.4,
+     "festa": "3:0.4+0.64"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "laranja",
+     "num": 4,
+     "x": 1440,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.5,
+     "festa": "3:0.4+0.96"
+    }
+   ]
+  },
+  {
+   "fundo": "escuro",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "R$ 1.000 A 10% AO ANO",
+     "tam": 70,
+     "y": 120,
+     "t": "4:0.4"
+    },
+    {
+     "tipo": "barras",
+     "x": 960,
+     "y": 800,
+     "w": 1200,
+     "h": 460,
+     "valores": [
+      1000,
+      1100,
+      1210,
+      1331
+     ],
+     "min": 600,
+     "max": 1400,
+     "cores": [
+      "cinza",
+      "azul",
+      "verde",
+      "ouro"
+     ],
+     "rotulos": [
+      "início",
+      "ano 1",
+      "ano 2",
+      "ano 3"
+     ],
+     "tamRotulo": 34,
+     "ts": [
+      "4:0.8",
+      "5:0.4",
+      "6:0.55",
+      "7:0.1"
+     ],
+     "pre": "R$ ",
+     "textos": [
+      "R$ 1.000",
+      "R$ 1.100",
+      "R$ 1.210",
+      "R$ 1.331"
+     ],
+     "tamValor": 46
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "+100",
+     "tam": 30,
+     "cor": "verde",
+     "x": 660,
+     "y": 280,
+     "t": "5:0.3"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "+110",
+     "tam": 30,
+     "cor": "verde",
+     "x": 1110,
+     "y": 250,
+     "t": "6:0.45"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "+121",
+     "tam": 30,
+     "cor": "verde",
+     "x": 1410,
+     "y": 220,
+     "t": "7:0.05"
+    },
+    {
+     "tipo": "selo",
+     "txt": "JUROS SOBRE JUROS",
+     "tam": 44,
+     "x": 500,
+     "y": 220,
+     "t": "7:0.6",
+     "brilho": true
+    }
+   ],
+   "impacto": true,
+   "capitulo": true
+  },
+  {
+   "fundo": "escuro",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "selo",
+     "txt": "REGRA DOS 72",
+     "tam": 80,
+     "y": 150,
+     "t": "8:0.5",
+     "brilho": true
+    },
+    {
+     "tipo": "conta",
+     "linhas": [
+      "72 ÷ taxa ao ano",
+      "= anos para dobrar"
+     ],
+     "ts": [
+      "9:0.2",
+      "9:0.6"
+     ],
+     "tam": 50,
+     "x": 960,
+     "y": 340
+    },
+    {
+     "tipo": "nota",
+     "w": 200,
+     "txt": "R$ 1.000",
+     "x": 420,
+     "y": 640,
+     "t": "10:0.45"
+    },
+    {
+     "tipo": "seta",
+     "de": [
+      560,
+      640
+     ],
+     "para": [
+      780,
+      640
+     ],
+     "cor": "ouro",
+     "t": "10:0.55",
+     "dur": 0.5
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "7 anos",
+     "tam": 30,
+     "x": 670,
+     "y": 580,
+     "t": "10:0.55"
+    },
+    {
+     "tipo": "nota",
+     "w": 240,
+     "txt": "R$ 2.000",
+     "x": 930,
+     "y": 640,
+     "t": "10:0.65"
+    },
+    {
+     "tipo": "seta",
+     "de": [
+      1090,
+      640
+     ],
+     "para": [
+      1310,
+      640
+     ],
+     "cor": "ouro",
+     "t": "10:0.8",
+     "dur": 0.5
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "14 anos",
+     "tam": 30,
+     "x": 1200,
+     "y": 580,
+     "t": "10:0.8"
+    },
+    {
+     "tipo": "nota",
+     "w": 280,
+     "txt": "R$ 4.000",
+     "x": 1480,
+     "y": 640,
+     "t": "10:0.9"
+    }
+   ]
+  },
+  {
+   "fundo": "cidade",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "boneco",
+     "cor": "azul",
+     "num": 1,
+     "x": 480,
+     "y": 880,
+     "s": 0.8,
+     "t": 0.2
+    },
+    {
+     "tipo": "boneco",
+     "cor": "verde",
+     "num": 2,
+     "x": 800,
+     "y": 880,
+     "s": 0.8,
+     "t": 0.30000000000000004
+    },
+    {
+     "tipo": "boneco",
+     "cor": "amarelo",
+     "num": 3,
+     "x": 1120,
+     "y": 880,
+     "s": 0.8,
+     "t": 0.4
+    },
+    {
+     "tipo": "boneco",
+     "cor": "laranja",
+     "num": 4,
+     "x": 1440,
+     "y": 880,
+     "s": 0.8,
+     "t": 0.5
+    },
+    {
+     "tipo": "selo",
+     "txt": "ATÉ OS 60 ANOS · 10% AO ANO",
+     "tam": 46,
+     "x": 960,
+     "y": 140,
+     "t": "11:0.5"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "AOS 25 · R$ 300",
+     "tam": 28,
+     "x": 480,
+     "y": 520,
+     "t": "12:0.2"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "AOS 35 · R$ 300",
+     "tam": 28,
+     "x": 800,
+     "y": 520,
+     "t": "12:0.55"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "AOS 45 · R$ 300",
+     "tam": 28,
+     "x": 1120,
+     "y": 520,
+     "t": "12:0.8"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "AOS 45 · R$ 600",
+     "tam": 28,
+     "cor": "laranja",
+     "x": 1440,
+     "y": 520,
+     "t": "13:0.7"
+    }
+   ],
+   "impacto": true,
+   "capitulo": true
+  },
+  {
+   "fundo": "escuro",
+   "clima": "final",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "AOS 60 ANOS",
+     "tam": 80,
+     "cor": "ouro",
+     "y": 120,
+     "t": "14:0.2"
+    },
+    {
+     "tipo": "barras",
+     "x": 960,
+     "y": 820,
+     "w": 1300,
+     "h": 520,
+     "valores": [
+      1027758,
+      371941,
+      119872,
+      239744
+     ],
+     "max": 1050000,
+     "cores": [
+      "azul",
+      "verde",
+      "amarelo",
+      "laranja"
+     ],
+     "rotulos": [
+      "desde os 25",
+      "desde os 35",
+      "desde os 45",
+      "45, o dobro"
+     ],
+     "tamRotulo": 32,
+     "ts": [
+      "18:0.15",
+      "17:0.2",
+      "15:0.25",
+      "16:0.25"
+     ],
+     "pre": "R$ ",
+     "suf": " mil",
+     "div": 1000,
+     "textos": [
+      "R$ 1,03 mi",
+      "R$ 372 mil",
+      "R$ 120 mil",
+      "R$ 240 mil"
+     ],
+     "tamValor": 44
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "do bolso: R$ 126 mil",
+     "tam": 28,
+     "cor": "ouro",
+     "x": 472,
+     "y": 360,
+     "t": "18:0.6"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "azul",
+     "num": 1,
+     "x": 472,
+     "y": 220,
+     "s": 0.4,
+     "festa": "18:0.4",
+     "t": "18:0.35"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "fundo": "escuro",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "cartao",
+     "titulo": "ATENÇÃO",
+     "icone": "🎈",
+     "cor": "vermelho",
+     "txt": "Os valores não descontam a inflação. Em dinheiro de hoje, valem menos.",
+     "w": 760,
+     "tam": 32,
+     "x": 960,
+     "y": 200,
+     "t": "19:0.15"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "NA PRÁTICA",
+     "icone": "🌱",
+     "cor": "verde",
+     "txt": "Comece com o que der e aumente quando puder.",
+     "w": 640,
+     "tam": 32,
+     "x": 600,
+     "y": 520,
+     "t": "20:0.15"
+    },
+    {
+     "tipo": "forma",
+     "forma": "circulo",
+     "w": 90,
+     "cor": "#f1f5f9",
+     "borda": "#cbd5e1",
+     "x": 1350,
+     "y": 560,
+     "t": "21:0.3",
+     "move": [
+      {
+       "t": "21:0.4",
+       "s": 3.0,
+       "dur": 2.2,
+       "som": "subida"
+      }
+     ]
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "cresce mais rápido no final",
+     "tam": 30,
+     "x": 1350,
+     "y": 800,
+     "t": "21:0.6"
+    }
+   ]
+  },
+  {
+   "fundo": "claro",
+   "clima": "final",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "OBRIGADO POR ASSISTIR!",
+     "tam": 72,
+     "cor": "tinta",
+     "y": 130,
+     "t": 0.1
+    },
+    {
+     "tipo": "inscrever",
+     "x": 960,
+     "y": 290,
+     "tam": 52,
+     "t": "22:0.25",
+     "clique": "22:0.5"
+    },
+    {
+     "tipo": "emoji",
+     "e": "👍",
+     "x": 680,
+     "y": 290,
+     "tam": 110,
+     "t": "22:0.15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔔",
+     "x": 1240,
+     "y": 290,
+     "tam": 100,
+     "t": "22:0.75",
+     "balanca": true
+    },
+    {
+     "tipo": "boneco",
+     "cor": "azul",
+     "num": 1,
+     "x": 480,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.2,
+     "festa": "23:0.35+0.00"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "verde",
+     "num": 2,
+     "x": 800,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.30000000000000004,
+     "festa": "23:0.35+0.32"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "amarelo",
+     "num": 3,
+     "x": 1120,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.4,
+     "festa": "23:0.35+0.64"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "laranja",
+     "num": 4,
+     "x": 1440,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.5,
+     "festa": "23:0.35+0.96"
+    },
+    {
+     "tipo": "circulo",
+     "num": 1,
+     "cor": "azul",
+     "r": 44,
+     "x": 480,
+     "y": 470,
+     "t": "23:0.35+0.00"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "AOS 25",
+     "tam": 26,
+     "x": 480,
+     "y": 400,
+     "t": "23:0.1"
+    },
+    {
+     "tipo": "circulo",
+     "num": 2,
+     "cor": "verde",
+     "r": 44,
+     "x": 800,
+     "y": 470,
+     "t": "23:0.35+0.32"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "AOS 35",
+     "tam": 26,
+     "x": 800,
+     "y": 400,
+     "t": "23:0.1"
+    },
+    {
+     "tipo": "circulo",
+     "num": 3,
+     "cor": "amarelo",
+     "r": 44,
+     "x": 1120,
+     "y": 470,
+     "t": "23:0.35+0.64"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "AOS 45",
+     "tam": 26,
+     "x": 1120,
+     "y": 400,
+     "t": "23:0.1"
+    },
+    {
+     "tipo": "circulo",
+     "num": 4,
+     "cor": "laranja",
+     "r": 44,
+     "x": 1440,
+     "y": 470,
+     "t": "23:0.35+0.96"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "AOS 45 · DOBRO",
+     "tam": 26,
+     "x": 1440,
+     "y": 400,
+     "t": "23:0.1"
+    }
+   ]
+  }
+ ]
+}

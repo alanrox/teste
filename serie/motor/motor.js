@@ -483,6 +483,22 @@
       if (el.titulo) { text((el.icone ? el.icone + '  ' : '') + el.titulo, -w / 2 + pad + 16, y + tam * 0.55, tam * 0.85, c, { weight: 900, align: 'left' }); y += th; }
       linhas.forEach(l => { text(l, -w / 2 + pad + 16, y + lh / 2, tam, '#ffffff', { weight: 700, align: 'left' }); y += lh; });
     },
+    // botão "Inscrever-se" com cursor que clica (vira "Inscrito")
+    inscrever(el, t, ci) {
+      const tc = el.clique != null ? T(el.clique, ci) : 1e9, feito = t >= tc, tam = el.tam || 46;
+      const txt = feito ? 'INSCRITO ✓' : 'INSCREVER-SE';
+      const w = largura(txt, tam) + tam * 1.6, h = tam * 2;
+      const pulso = feito ? 1 + 0.12 * Math.sin(Math.min(1, (t - tc) / 0.3) * Math.PI) : 1;
+      ctx.save(); ctx.scale(pulso, pulso);
+      rr(-w / 2, -h / 2, w, h, 14); ctx.fillStyle = feito ? '#475569' : '#e11d24'; ctx.fill();
+      text(txt, 0, 2, tam, '#ffffff', { weight: 900 });
+      ctx.restore();
+      const k = easeInOut(prog(t, tc - 0.8, tc - 0.1));
+      if (t > tc - 0.9 && t < tc + 0.7) {
+        ctx.save(); ctx.translate(lerp(w * 0.55, w * 0.18, k), lerp(h * 1.6, h * 0.35, k));
+        emoji('👆', tam * 1.6); ctx.restore();
+      }
+    },
     som() {},
   };
   const SEMPOP = new Set(['contador', 'conta', 'barras', 'grade', 'pizza', 'seta', 'moedas', 'multidao', 'som', 'termometro']);
@@ -629,6 +645,7 @@
             break;
           case 'pizza': el.fatias.forEach((_, i) => add(el.ts ? T(el.ts[i], ci) : t0 + i * (el.passo ?? 0.7), 'pop', 520 + i * 80, 0.4)); break;
           case 'multidao': (el.linhas || [5]).forEach((_, r) => add(t0 + r * (el.passo ?? 0.25), 'pop', 480 + r * 60, 0.3)); break;
+          case 'inscrever': if (el.clique != null) { add(T(el.clique, ci), 'tique', 2400, 0.6); add(T(el.clique, ci) + 0.03, 'sino', 1568, 0.3); } add(t0, 'pop', 600, 0.4); break;
           case 'cartao': add(t0, 'pop', 600, 0.45); add(t0 + 0.02, 'sino', 1319, 0.18); break;
           case 'placar': for (const it of el.itens) for (const p of it.passos || []) add(T(p.t, ci), 'pop', 640, 0.4); break;
           case 'termometro': (el.niveis || []).forEach(kf => add(T(kf.t, ci), kf.v > (el.v ?? 0.3) ? 'subida' : 'descida', 0, 0.12, { dur: kf.dur ?? 0.9 })); break;

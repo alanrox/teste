@@ -1,0 +1,1051 @@
+{
+ "titulo": "Reserva de emergência na prática",
+ "formato": "horizontal",
+ "vozes": [
+  "pm_alex"
+ ],
+ "velocidade": 1.05,
+ "falas": [
+  {
+   "cena": 0,
+   "fala": "Imagina perder o emprego amanhã. Quanto tempo você aguentaria pagando as contas?",
+   "legendas": [
+    "Imagina perder o emprego amanhã.",
+    "Quanto tempo você aguentaria pagando as contas?"
+   ]
+  },
+  {
+   "cena": 0,
+   "fala": "A resposta está na reserva de emergência. Hoje você vai ver quanto guardar, e onde deixar esse dinheiro rendendo, sem correr risco.",
+   "legendas": [
+    "A resposta está na reserva de emergência.",
+    "Hoje você vai ver quanto guardar, e onde deixar esse dinheiro rendendo, sem correr risco."
+   ]
+  },
+  {
+   "cena": 1,
+   "fala": "Antes de começar: se você quer organizar o seu dinheiro de um jeito simples, se inscreve no canal e deixa o laique. Isso ajuda muito o canal.",
+   "legendas": [
+    "Antes de começar: se você quer organizar o seu dinheiro de um jeito simples…",
+    "…se inscreve no canal e deixa o like. Isso ajuda muito o canal."
+   ]
+  },
+  {
+   "cena": 2,
+   "fala": "Reserva de emergência é um dinheiro separado só pra imprevistos: perder o emprego, uma doença, o carro quebrar.",
+   "legendas": [
+    "Reserva de emergência é um dinheiro separado só pra imprevistos:",
+    "perder o emprego, uma doença, o carro quebrar."
+   ]
+  },
+  {
+   "cena": 2,
+   "fala": "Ela não é pra viagem, nem pra investir em ações. A função dela é te proteger, e estar disponível na hora que você precisar.",
+   "legendas": [
+    "Ela não é pra viagem, nem pra investir em ações.",
+    "A função dela é te proteger, e estar disponível na hora que você precisar."
+   ]
+  },
+  {
+   "cena": 3,
+   "fala": "Quanto guardar? A conta é simples: some quanto você gasta por mês com o essencial.",
+   "legendas": [
+    "Quanto guardar? A conta é simples:",
+    "some quanto você gasta por mês com o essencial."
+   ],
+   "vel": 1.08
+  },
+  {
+   "cena": 3,
+   "fala": "Se você tem carteira assinada, guarde de três a seis meses desses gastos. Se é autônomo, ou tem renda que varia, o ideal é de seis a doze meses.",
+   "legendas": [
+    "Se você tem carteira assinada, guarde de 3 a 6 meses desses gastos.",
+    "Se é autônomo, ou tem renda que varia, o ideal é de 6 a 12 meses."
+   ]
+  },
+  {
+   "cena": 3,
+   "fala": "Por exemplo: quem gasta três mil por mês, com carteira assinada, precisa de nove a dezoito mil reais.",
+   "legendas": [
+    "Por exemplo: quem gasta R$ 3.000 por mês, com carteira assinada…",
+    "…precisa de R$ 9 mil a R$ 18 mil."
+   ]
+  },
+  {
+   "cena": 3,
+   "fala": "Parece muito? Não precisa juntar de uma vez. Comece com um mês de gastos, e vá aumentando.",
+   "legendas": [
+    "Parece muito? Não precisa juntar de uma vez.",
+    "Comece com um mês de gastos, e vá aumentando."
+   ]
+  },
+  {
+   "cena": 4,
+   "fala": "Agora, onde deixar esse dinheiro? Quatro irmãos tinham dez mil reais de reserva. Cada um guardou num lugar.",
+   "legendas": [
+    "Agora, onde deixar esse dinheiro?",
+    "Quatro irmãos tinham R$ 10 mil de reserva. Cada um guardou num lugar."
+   ],
+   "vel": 1.08
+  },
+  {
+   "cena": 4,
+   "fala": "O primeiro deixou na conta corrente. O segundo, na poupança.",
+   "legendas": [
+    "O primeiro deixou na conta corrente. O segundo, na poupança."
+   ]
+  },
+  {
+   "cena": 4,
+   "fala": "O terceiro colocou no Tesouro Selic. E o quarto, num cê dê bê de liquidez diária, que paga cem por cento do cê dê i.",
+   "legendas": [
+    "O terceiro colocou no Tesouro Selic.",
+    "E o quarto, num CDB de liquidez diária, que paga 100% do CDI."
+   ]
+  },
+  {
+   "cena": 5,
+   "fala": "Os quatro podiam sacar o dinheiro quando quisessem. Mas veja quanto cada um tinha depois de um ano, com a Selic a dez por cento.",
+   "legendas": [
+    "Os quatro podiam sacar o dinheiro quando quisessem.",
+    "Mas veja quanto cada um tinha depois de um ano, com a Selic a 10%."
+   ]
+  },
+  {
+   "cena": 5,
+   "fala": "Na conta corrente: os mesmos dez mil. Não rendeu nada.",
+   "legendas": [
+    "Na conta corrente: os mesmos R$ 10 mil. Não rendeu nada."
+   ]
+  },
+  {
+   "cena": 5,
+   "fala": "Na poupança: cerca de dez mil, seiscentos e cinquenta. Ela é isenta de imposto, mas rende menos.",
+   "legendas": [
+    "Na poupança: cerca de R$ 10.650.",
+    "Ela é isenta de imposto, mas rende menos."
+   ]
+  },
+  {
+   "cena": 5,
+   "fala": "No Tesouro Selic e no cê dê bê: cerca de dez mil, oitocentos e vinte e cinco, já descontado o imposto de renda.",
+   "legendas": [
+    "No Tesouro Selic e no CDB: cerca de R$ 10.825…",
+    "…já descontado o Imposto de Renda."
+   ]
+  },
+  {
+   "cena": 6,
+   "fala": "E a segurança? O Tesouro Selic é garantido pelo governo federal. O cê dê bê, pelo éfe gê cê, até duzentos e cinquenta mil reais por pessoa, em cada banco.",
+   "legendas": [
+    "E a segurança? O Tesouro Selic é garantido pelo governo federal.",
+    "O CDB, pelo FGC, até R$ 250 mil por pessoa, em cada banco."
+   ]
+  },
+  {
+   "cena": 6,
+   "fala": "Os dois estão entre os investimentos mais seguros do país. E o dinheiro cai na conta no mesmo dia, ou no dia útil seguinte.",
+   "legendas": [
+    "Os dois estão entre os investimentos mais seguros do país.",
+    "E o dinheiro cai na conta no mesmo dia, ou no dia útil seguinte."
+   ]
+  },
+  {
+   "cena": 6,
+   "fala": "Um erro comum é colocar a reserva em ações, ou em fundos com resgate demorado. Na hora da emergência, o dinheiro pode estar valendo menos, ou preso.",
+   "legendas": [
+    "Um erro comum é colocar a reserva em ações, ou em fundos com resgate demorado.",
+    "Na hora da emergência, o dinheiro pode estar valendo menos, ou preso."
+   ]
+  },
+  {
+   "cena": 7,
+   "fala": "Na prática: use o aplicativo do seu banco, ou de uma corretora, procure Tesouro Selic, ou cê dê bê de liquidez diária com cem por cento do cê dê i, e programe um valor todo mês.",
+   "legendas": [
+    "Na prática: use o app do seu banco ou de uma corretora…",
+    "…procure Tesouro Selic, ou CDB de liquidez diária com 100% do CDI, e programe um valor todo mês."
+   ]
+  },
+  {
+   "cena": 7,
+   "fala": "Com quinhentos reais por mês, uma reserva de nove mil fica pronta em cerca de um ano e meio.",
+   "legendas": [
+    "Com R$ 500 por mês, uma reserva de R$ 9 mil fica pronta em cerca de um ano e meio."
+   ]
+  },
+  {
+   "cena": 8,
+   "fala": "Então, quem fez a melhor escolha?",
+   "legendas": [
+    "Então, quem fez a melhor escolha?"
+   ],
+   "suspense": 1.3,
+   "vel": 1.0
+  },
+  {
+   "cena": 8,
+   "fala": "O terceiro e o quarto: o dinheiro rendeu, ficou seguro, e estava disponível na hora. O segundo ficou no meio do caminho. E o primeiro perdeu pra inflação.",
+   "legendas": [
+    "O terceiro e o quarto: o dinheiro rendeu, ficou seguro, e estava disponível na hora.",
+    "O segundo ficou no meio do caminho. E o primeiro perdeu pra inflação."
+   ]
+  },
+  {
+   "cena": 9,
+   "fala": "Se esse vídeo te ajudou, deixa o laique, se inscreve e ativa o sininho, pra não perder os próximos.",
+   "legendas": [
+    "Se esse vídeo te ajudou, deixa o like, se inscreve e ativa o sininho…",
+    "…pra não perder os próximos."
+   ]
+  },
+  {
+   "cena": 9,
+   "fala": "E comenta aqui embaixo: onde está a sua reserva hoje? Um, dois, três ou quatro? Até o próximo vídeo!",
+   "legendas": [
+    "E comenta aqui embaixo: onde está a sua reserva hoje? 1, 2, 3 ou 4?",
+    "Até o próximo vídeo!"
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "tipo": "placar",
+   "x": 1450,
+   "y": 28,
+   "w": 440,
+   "t": "10:0.0",
+   "sai": "22:0-0.4",
+   "itens": [
+    {
+     "num": 1,
+     "cor": "azul",
+     "passos": [
+      {
+       "t": "11:0.2",
+       "txt": "conta corrente"
+      }
+     ]
+    },
+    {
+     "num": 2,
+     "cor": "verde",
+     "passos": [
+      {
+       "t": "11:0.65",
+       "txt": "poupança"
+      }
+     ]
+    },
+    {
+     "num": 3,
+     "cor": "amarelo",
+     "passos": [
+      {
+       "t": "12:0.2",
+       "txt": "Tesouro Selic"
+      }
+     ]
+    },
+    {
+     "num": 4,
+     "cor": "laranja",
+     "passos": [
+      {
+       "t": "12:0.6",
+       "txt": "CDB 100% do CDI"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cenas": [
+  {
+   "fundo": "escuro",
+   "clima": "leve",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "RESERVA DE EMERGÊNCIA",
+     "tam": 96,
+     "cor": "ouro",
+     "y": 160,
+     "t": 0.1
+    },
+    {
+     "tipo": "emoji",
+     "e": "💼",
+     "x": 700,
+     "y": 440,
+     "tam": 160,
+     "t": "1:0.15"
+    },
+    {
+     "tipo": "xis",
+     "r": 70,
+     "x": 700,
+     "y": 440,
+     "t": "1:0.4"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "x": 960,
+     "y": 450,
+     "tam": 150,
+     "t": "1:0.7",
+     "balanca": true
+    },
+    {
+     "tipo": "emoji",
+     "e": "🛟",
+     "x": 1220,
+     "y": 450,
+     "tam": 160,
+     "t": "2:0.15",
+     "gira": 0.3
+    },
+    {
+     "tipo": "boneco",
+     "cor": "cinza",
+     "x": 960,
+     "y": 880,
+     "s": 0.7,
+     "olhar": true,
+     "boca": "triste",
+     "t": 0.3
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.05,
+     "dur": 12
+    }
+   ]
+  },
+  {
+   "fundo": "claro",
+   "clima": "leve",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "ANTES DE COMEÇAR…",
+     "tam": 70,
+     "cor": "tinta",
+     "y": 150,
+     "t": 0.1
+    },
+    {
+     "tipo": "inscrever",
+     "x": 960,
+     "y": 340,
+     "tam": 56,
+     "t": "3:0.3",
+     "clique": "3:0.55"
+    },
+    {
+     "tipo": "emoji",
+     "e": "👍",
+     "x": 700,
+     "y": 340,
+     "tam": 120,
+     "t": "3:0.62",
+     "som": "pop",
+     "f": 700
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔔",
+     "x": 1240,
+     "y": 340,
+     "tam": 110,
+     "t": "3:0.75",
+     "balanca": true
+    },
+    {
+     "tipo": "boneco",
+     "cor": "azul",
+     "num": 1,
+     "x": 480,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.2,
+     "festa": "3:0.4+0.00"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "verde",
+     "num": 2,
+     "x": 800,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.30000000000000004,
+     "festa": "3:0.4+0.32"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "amarelo",
+     "num": 3,
+     "x": 1120,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.4,
+     "festa": "3:0.4+0.64"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "laranja",
+     "num": 4,
+     "x": 1440,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.5,
+     "festa": "3:0.4+0.96"
+    }
+   ]
+  },
+  {
+   "fundo": "escuro",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "emoji",
+     "e": "🛟",
+     "x": 960,
+     "y": 300,
+     "tam": 200,
+     "t": "4:0.1",
+     "gira": 0.25
+    },
+    {
+     "tipo": "emoji",
+     "e": "💼",
+     "x": 640,
+     "y": 560,
+     "tam": 120,
+     "t": "4:0.55"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏥",
+     "x": 960,
+     "y": 560,
+     "tam": 120,
+     "t": "4:0.7"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔧",
+     "x": 1280,
+     "y": 560,
+     "tam": 120,
+     "t": "4:0.85"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "NÃO É PARA",
+     "icone": "🚫",
+     "cor": "vermelho",
+     "txt": "viagem, compras ou investir em ações",
+     "w": 560,
+     "tam": 32,
+     "x": 600,
+     "y": 760,
+     "t": "5:0.15"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "É PARA",
+     "icone": "✅",
+     "cor": "verde",
+     "txt": "te proteger e estar disponível na hora",
+     "w": 560,
+     "tam": 32,
+     "x": 1320,
+     "y": 760,
+     "t": "5:0.6"
+    }
+   ],
+   "impacto": true,
+   "capitulo": true
+  },
+  {
+   "fundo": "escuro",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "QUANTO GUARDAR?",
+     "tam": 80,
+     "y": 130,
+     "t": "6:0.05"
+    },
+    {
+     "tipo": "selo",
+     "txt": "CARTEIRA ASSINADA: 3 A 6 MESES",
+     "tam": 38,
+     "cor": "azul",
+     "x": 560,
+     "y": 290,
+     "t": "7:0.2"
+    },
+    {
+     "tipo": "selo",
+     "txt": "AUTÔNOMO: 6 A 12 MESES",
+     "tam": 38,
+     "cor": "laranja",
+     "x": 1340,
+     "y": 290,
+     "t": "7:0.65"
+    },
+    {
+     "tipo": "caixa",
+     "w": 900,
+     "h": 260,
+     "x": 960,
+     "y": 530,
+     "t": "8:0.05",
+     "som": false
+    },
+    {
+     "tipo": "conta",
+     "linhas": [
+      "gasto essencial: R$ 3.000 por mês",
+      "× 3 a 6 meses",
+      "= R$ 9 mil a R$ 18 mil"
+     ],
+     "ts": [
+      "8:0.15",
+      "8:0.5",
+      "8:0.8"
+     ],
+     "tam": 46,
+     "x": 960,
+     "y": 530
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "DICA",
+     "icone": "💡",
+     "cor": "verde",
+     "txt": "Comece com 1 mês de gastos e vá aumentando.",
+     "w": 640,
+     "tam": 32,
+     "x": 960,
+     "y": 790,
+     "t": "9:0.4"
+    }
+   ]
+  },
+  {
+   "fundo": "cidade",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "boneco",
+     "cor": "azul",
+     "num": 1,
+     "x": 480,
+     "y": 880,
+     "s": 0.8,
+     "t": 0.2
+    },
+    {
+     "tipo": "boneco",
+     "cor": "verde",
+     "num": 2,
+     "x": 800,
+     "y": 880,
+     "s": 0.8,
+     "t": 0.30000000000000004
+    },
+    {
+     "tipo": "boneco",
+     "cor": "amarelo",
+     "num": 3,
+     "x": 1120,
+     "y": 880,
+     "s": 0.8,
+     "t": 0.4
+    },
+    {
+     "tipo": "boneco",
+     "cor": "laranja",
+     "num": 4,
+     "x": 1440,
+     "y": 880,
+     "s": 0.8,
+     "t": 0.5
+    },
+    {
+     "tipo": "selo",
+     "txt": "R$ 10 MIL DE RESERVA",
+     "tam": 50,
+     "x": 960,
+     "y": 140,
+     "t": "10:0.5"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏦",
+     "x": 480,
+     "y": 520,
+     "tam": 110,
+     "t": "11:0.1"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "CONTA CORRENTE",
+     "tam": 28,
+     "x": 480,
+     "y": 420,
+     "t": "11:0.1"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐷",
+     "x": 800,
+     "y": 520,
+     "tam": 110,
+     "t": "11:0.6"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "POUPANÇA",
+     "tam": 28,
+     "x": 800,
+     "y": 420,
+     "t": "11:0.6"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏛️",
+     "x": 1120,
+     "y": 520,
+     "tam": 110,
+     "t": "12:0.1"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "TESOURO SELIC",
+     "tam": 28,
+     "x": 1120,
+     "y": 420,
+     "t": "12:0.1"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📈",
+     "x": 1440,
+     "y": 520,
+     "tam": 110,
+     "t": "12:0.55"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "CDB 100% CDI",
+     "tam": 28,
+     "x": 1440,
+     "y": 420,
+     "t": "12:0.55"
+    }
+   ],
+   "impacto": true,
+   "capitulo": true
+  },
+  {
+   "fundo": "escuro",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "DEPOIS DE 1 ANO",
+     "tam": 76,
+     "y": 120,
+     "t": "13:0.1"
+    },
+    {
+     "tipo": "barras",
+     "x": 960,
+     "y": 800,
+     "w": 1300,
+     "h": 460,
+     "valores": [
+      10000,
+      10650,
+      10825,
+      10825
+     ],
+     "min": 9500,
+     "max": 11000,
+     "cores": [
+      "azul",
+      "verde",
+      "amarelo",
+      "laranja"
+     ],
+     "rotulos": [
+      "conta corrente",
+      "poupança",
+      "Tesouro Selic",
+      "CDB 100% CDI"
+     ],
+     "tamRotulo": 32,
+     "ts": [
+      "14:0.3",
+      "15:0.3",
+      "16:0.3",
+      "16:0.45"
+     ],
+     "pre": "R$ ",
+     "textos": [
+      "R$ 10.000",
+      "R$ 10.650",
+      "R$ 10.825",
+      "R$ 10.825"
+     ],
+     "tamValor": 44
+    }
+   ]
+  },
+  {
+   "fundo": "escuro",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "predio",
+     "txt": "GOVERNO",
+     "governo": true,
+     "x": 520,
+     "y": 640,
+     "s": 0.7,
+     "t": "17:0.05"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "Tesouro Selic",
+     "tam": 32,
+     "cor": "azul",
+     "x": 520,
+     "y": 700,
+     "t": "17:0.2"
+    },
+    {
+     "tipo": "escudo",
+     "txt": "FGC",
+     "s": 0.75,
+     "x": 1360,
+     "y": 430,
+     "t": "17:0.55"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "CDB: até R$ 250 mil",
+     "tam": 32,
+     "cor": "verde",
+     "x": 1360,
+     "y": 700,
+     "t": "17:0.7"
+    },
+    {
+     "tipo": "selo",
+     "txt": "SAQUE NO MESMO DIA OU NO SEGUINTE",
+     "tam": 36,
+     "cor": "ciano",
+     "x": 940,
+     "y": 120,
+     "t": "18:0.6"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "ERRO COMUM",
+     "icone": "⚠️",
+     "cor": "vermelho",
+     "txt": "Reserva em ações ou em fundo com resgate demorado.",
+     "w": 700,
+     "tam": 32,
+     "x": 960,
+     "y": 820,
+     "t": "19:0.1"
+    }
+   ]
+  },
+  {
+   "fundo": "claro",
+   "clima": "normal",
+   "els": [
+    {
+     "tipo": "cartao",
+     "titulo": "NA PRÁTICA",
+     "icone": "📱",
+     "cor": "verde",
+     "txt": "1. Abra o app do banco ou da corretora\n2. Procure Tesouro Selic ou CDB com liquidez diária\n3. Programe um valor todo mês",
+     "w": 820,
+     "tam": 34,
+     "x": 960,
+     "y": 250,
+     "t": "20:0.1"
+    },
+    {
+     "tipo": "caixa",
+     "w": 760,
+     "h": 220,
+     "x": 960,
+     "y": 620,
+     "cor": "rgba(8,12,28,0.85)",
+     "t": "21:0.05",
+     "som": false
+    },
+    {
+     "tipo": "grade",
+     "n": 18,
+     "cols": 9,
+     "cel": 52,
+     "gap": 10,
+     "corA": "verde",
+     "x": 960,
+     "y": 600,
+     "t": "21:0.2",
+     "passo": 0.08
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "18 meses × R$ 500 = R$ 9.000",
+     "tam": 32,
+     "x": 960,
+     "y": 700,
+     "t": "21:0.6"
+    }
+   ]
+  },
+  {
+   "fundo": "escuro",
+   "clima": "final",
+   "els": [
+    {
+     "tipo": "boneco",
+     "cor": "azul",
+     "num": 1,
+     "x": 480,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.2
+    },
+    {
+     "tipo": "boneco",
+     "cor": "verde",
+     "num": 2,
+     "x": 800,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.30000000000000004
+    },
+    {
+     "tipo": "boneco",
+     "cor": "amarelo",
+     "num": 3,
+     "x": 1120,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.4
+    },
+    {
+     "tipo": "boneco",
+     "cor": "laranja",
+     "num": 4,
+     "x": 1440,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.5
+    },
+    {
+     "tipo": "texto",
+     "txt": "A MELHOR ESCOLHA",
+     "tam": 80,
+     "cor": "ouro",
+     "y": 140,
+     "t": "22:0.2"
+    },
+    {
+     "tipo": "ok",
+     "r": 50,
+     "x": 1120,
+     "y": 470,
+     "t": "23:0.15"
+    },
+    {
+     "tipo": "ok",
+     "r": 50,
+     "x": 1440,
+     "y": 470,
+     "t": "23:0.2"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "no meio do caminho",
+     "tam": 28,
+     "cor": "ouro",
+     "x": 800,
+     "y": 470,
+     "t": "23:0.62"
+    },
+    {
+     "tipo": "xis",
+     "r": 46,
+     "x": 480,
+     "y": 470,
+     "t": "23:0.85"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "fundo": "claro",
+   "clima": "final",
+   "els": [
+    {
+     "tipo": "texto",
+     "txt": "OBRIGADO POR ASSISTIR!",
+     "tam": 72,
+     "cor": "tinta",
+     "y": 130,
+     "t": 0.1
+    },
+    {
+     "tipo": "inscrever",
+     "x": 960,
+     "y": 290,
+     "tam": 52,
+     "t": "24:0.25",
+     "clique": "24:0.5"
+    },
+    {
+     "tipo": "emoji",
+     "e": "👍",
+     "x": 680,
+     "y": 290,
+     "tam": 110,
+     "t": "24:0.15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔔",
+     "x": 1240,
+     "y": 290,
+     "tam": 100,
+     "t": "24:0.75",
+     "balanca": true
+    },
+    {
+     "tipo": "boneco",
+     "cor": "azul",
+     "num": 1,
+     "x": 480,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.2,
+     "festa": "25:0.35+0.00"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "verde",
+     "num": 2,
+     "x": 800,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.30000000000000004,
+     "festa": "25:0.35+0.32"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "amarelo",
+     "num": 3,
+     "x": 1120,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.4,
+     "festa": "25:0.35+0.64"
+    },
+    {
+     "tipo": "boneco",
+     "cor": "laranja",
+     "num": 4,
+     "x": 1440,
+     "y": 840,
+     "s": 0.8,
+     "t": 0.5,
+     "festa": "25:0.35+0.96"
+    },
+    {
+     "tipo": "circulo",
+     "num": 1,
+     "cor": "azul",
+     "r": 44,
+     "x": 480,
+     "y": 470,
+     "t": "25:0.35+0.00"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "CONTA CORRENTE",
+     "tam": 26,
+     "x": 480,
+     "y": 400,
+     "t": "25:0.1"
+    },
+    {
+     "tipo": "circulo",
+     "num": 2,
+     "cor": "verde",
+     "r": 44,
+     "x": 800,
+     "y": 470,
+     "t": "25:0.35+0.32"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "POUPANÇA",
+     "tam": 26,
+     "x": 800,
+     "y": 400,
+     "t": "25:0.1"
+    },
+    {
+     "tipo": "circulo",
+     "num": 3,
+     "cor": "amarelo",
+     "r": 44,
+     "x": 1120,
+     "y": 470,
+     "t": "25:0.35+0.64"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "TESOURO SELIC",
+     "tam": 26,
+     "x": 1120,
+     "y": 400,
+     "t": "25:0.1"
+    },
+    {
+     "tipo": "circulo",
+     "num": 4,
+     "cor": "laranja",
+     "r": 44,
+     "x": 1440,
+     "y": 470,
+     "t": "25:0.35+0.96"
+    },
+    {
+     "tipo": "etiqueta",
+     "txt": "CDB 100% CDI",
+     "tam": 26,
+     "x": 1440,
+     "y": 400,
+     "t": "25:0.1"
+    }
+   ]
+  }
+ ]
+}
